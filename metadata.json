@@ -1,0 +1,6 @@
+{
+  "name": "GIBRAnimasi",
+  "description": "Ciptakan animasi vektor SVG premium dengan mudah menggunakan kecerdasan buatan Google Gemini. Dilengkapi dengan riset tren kata kunci mikrostock komersial dan mode autopilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
